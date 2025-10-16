@@ -142,14 +142,14 @@ function TemplateLockContentOnlyMenuItems( { clientId, onClose } ) {
 		return null;
 	}
 
-	const { modifyContentLockBlock } = unlock( blockEditorActions );
+	const { editContentOnlySection } = unlock( blockEditorActions );
 
 	return (
 		<>
 			<BlockSettingsMenuFirstItem>
 				<MenuItem
 					onClick={ () => {
-						modifyContentLockBlock( contentLockingParent );
+						editContentOnlySection( contentLockingParent );
 						onClose();
 					} }
 				>
